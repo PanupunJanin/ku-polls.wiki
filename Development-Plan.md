@@ -40,7 +40,7 @@ At the start of each iteration, the project plan and project requirements are re
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
-|           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|           | The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts. |
 
 ## Technology and Tools
 

@@ -30,22 +30,16 @@ The majority of poll/survey questions are multiple choice, requiring respondents
 
 ## Vision
 
-For the KU community
-who want to conduct surveys and polls open to the community,
-KU Polls is an easy to use web application that 
-enables people to create or participate in poll and surveys,
-and view or modify one's choice any time during the polling period.
+KU Polls is an intuitive web application that enables individuals to make or participate in polls and surveys, as well as view or alter one's choice at any moment throughout the polling period, for the KU community who wish to conduct surveys and polls open to the community.
 
-Our application has a simple procedure for creating polls,
-and allows everyone to see the results of a poll or survey.
+Our program makes it simple to create polls and allows users to view poll or survey results.
 
 ## Additional Detail
 
-The opening and closing dates for each poll/survey question are optional.  
-A question is not visible to web visitors before the opening date,
-and voting or modifying an existing vote is not allowed after
-the closing date, but the poll/survey and results can be 
-viewed after the closing date.
+Each poll/survey question's start and end dates are optional.  
+The poll/survey and results can be accessed beyond the closing date, 
+however a question is not available to website visitors before the opening date and voting 
+or changing an existing vote is not permitted after that day.
 
 ## Alternative Products and Solutions
 

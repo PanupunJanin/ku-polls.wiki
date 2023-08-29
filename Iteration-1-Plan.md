@@ -9,7 +9,7 @@ A functional web application that displays poll questions and lets users choose 
 5. Poll questions and choices can be added or changed using the admin interface.
 
 ## Milestone
-1. Application displays a list of active polls and allows voting on each poll.
+1. Application displays a list of active polls and allows voting on each published poll.
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
 ## Tasks

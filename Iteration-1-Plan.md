@@ -1,11 +1,11 @@
 ## Goal
-A workable web app that displays poll questions and allows visitors to select a poll question from a list of responses. The application displays the correct number of "votes" for each choice in the selected poll question. The results are retained even if the application is restarted.
+A functional web application that displays poll questions and lets users choose one from a selection of answers. For each option in the chosen poll question, the application displays the precise number of "votes" for each option. Even if the application is relaunched, the results are still available.
 
 ## Features
 1. Display a list of poll questions with multiple-choice answers.
-2. Visitors can select a poll question and vote for a choice. His vote is added to the total.
+2. Visitors can select a poll question and vote for a choice. His vote will be added to the total.
 3. Visitors can see total votes for each choice in a poll.
-4. Each poll has a publication date (start date) & is visible only on or after this date.
+4. Each and every poll has a publication date & is visible only on or after this date.
 5. Poll questions and choices can be added or changed using the admin interface.
 
 ## Milestone

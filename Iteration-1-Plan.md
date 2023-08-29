@@ -1,1 +1,0 @@
-Welcome to the ku-polls Iteration 1 Plan wiki!

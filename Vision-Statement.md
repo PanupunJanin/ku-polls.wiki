@@ -23,14 +23,10 @@
 
 ## Background
 
-KU staff and students often want to conduct polls or surveys
-within KU, or within a unit or organization at KU.
-The polls or surveys provide input for making decisions,
-planning events, and learning others' preferences and ideas,
-but they aren't critical (like voting for a representative).
+It's common for KU employees and students to wish to survey or poll other KU employees or members of a certain KU unit or organization. 
+The results of the polls or surveys don't matter (like casting a vote for a representative), but they do help in decision-making, event planning, and learning about people's preferences and views.
 
-The most common poll/survey questions are multiple choice, 
-where the poll taker selects a choice from a list of choices.
+The majority of poll/survey questions are multiple choice, requiring respondents to pick an option from a list of options.
 
 ## Vision
 
